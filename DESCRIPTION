@@ -1,0 +1,17 @@
+Package: woaishulitongji
+Type: Package
+Title: Ridge Regression and Leave-One-Out Cross-Validation
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jane", "Doe",
+      email = "jane@example.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Compute ridge regression paths using eigendecomposition,
+    singular value decomposition, or direct solution of the normal equations.
+    Estimate leave-one-out prediction errors using the hat matrix.
+License: What license is it under?
+Encoding: UTF-8
+Config/roxygen2/version: 8.1.2
